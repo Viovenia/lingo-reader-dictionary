@@ -1,0 +1,30 @@
+{
+  "source_url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+  "source_file": "kaikki.org-dictionary-English.jsonl.gz",
+  "source_bytes": 534186395,
+  "source_sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+  "extracted_by_kaikki": "2026-10-30",
+  "wiktionary_dump": "2026-10-01",
+  "wiktextract_commit": "19f9a30",
+  "wikitextprocessor_commit": "6f96ddf",
+  "cut": "v4+old-keep",
+  "options": {
+    "names": false,
+    "multiword": false,
+    "old": "keep"
+  },
+  "schema_version": 1,
+  "source_lines": 1499161,
+  "entries": 520070,
+  "senses": 690551,
+  "old_senses_kept": 58947,
+  "old_senses_dropped": 0,
+  "form_links": 444167,
+  "form_links_added_through_chains": 47947,
+  "form_links_dropped_without_entry": 94335,
+  "database_file": "lingo-dictionary.sqlite",
+  "database_bytes": 85651456,
+  "database_sha256": "4049141b56a0ff353d7cff9896f28743a8584201675b2f2e6b567514d596cde5",
+  "probe_words_missing": [],
+  "licence": "Wiktionary text CC BY-SA 4.0 and GFDL; database CC BY-SA 4.0"
+}

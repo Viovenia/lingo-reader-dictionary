@@ -1,0 +1,4 @@
+*.sqlite
+*.sqlite.gz
+*.jsonl.gz
+.DS_Store
